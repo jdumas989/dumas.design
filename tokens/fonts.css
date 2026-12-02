@@ -1,0 +1,8 @@
+/* =========================================================================
+   fonts.css — webfont loading
+   The portfolio uses Google Fonts. EB Garamond stands in for the licensed
+   Adobe Garamond Pro used in the live site (see readme → Typography).
+   Voices: EB Garamond (editorial), Space Grotesk (modern), Fraunces (bold
+   serif), Hanken Grotesk (UI/sans utility), Instrument Serif (display alt).
+   ========================================================================= */
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap");

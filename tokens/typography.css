@@ -1,0 +1,14 @@
+/* =========================================================================
+   typography.css — type tokens
+   One editorial serif carries both display and body; italics are expressive
+   and used for emphasis. The accent eyebrow/labels switch to tight uppercase.
+   --head-italic / --head-weight let the "type voice" tweak reshape headings
+   without touching markup (see tokens/modes.css).
+   ========================================================================= */
+:root {
+  --font-head: "adobe-garamond-pro", "EB Garamond", Garamond, "Times New Roman", serif;
+  --font-body: "adobe-garamond-pro", "EB Garamond", Garamond, "Times New Roman", serif;
+  --font-ui:   "Hanken Grotesk", system-ui, sans-serif; /* utility / dense UI */
+  --head-italic: italic;   /* display italic on/off                       */
+  --head-weight: 400;      /* heading weight                              */
+}

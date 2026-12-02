@@ -1,0 +1,15 @@
+/* =========================================================================
+   spacing.css — layout, radii & motion tokens
+   Spacing is fluid: most gaps/padding use clamp() so the editorial rhythm
+   scales between phone and wide desktop. Two radii only — 16 / 26.
+   ========================================================================= */
+:root {
+  --maxw:  1320px;                    /* content column max-width          */
+  --pad-x: clamp(20px, 5vw, 84px);    /* page gutter                       */
+  --nav-h: 76px;                      /* fixed nav height                  */
+
+  --radius:    16px;                  /* cards, figures, tags              */
+  --radius-lg: 26px;                  /* large media / hero surfaces       */
+
+  --m: 1;   /* motion-energy multiplier (0.4 calm · 1 balanced · 1.85 bold) */
+}

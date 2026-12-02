@@ -1,0 +1,26 @@
+/* =========================================================================
+   colors.css — Dumas Design System palette
+   Cool near-black ink on a faint mint-grey page, one electric mint accent.
+   The work is organised into four "chapters" (Why / How / What / Evaluate),
+   each rendered as its own colour field that alternates white and faint mint.
+   ========================================================================= */
+:root {
+  /* --- core neutrals --- */
+  --bg:        #F5F8F6;          /* page — faint cool mint-grey            */
+  --surface:   #FFFFFF;          /* cards, raised surfaces                 */
+  --ink:       #0B0F0C;          /* primary text — near-black, green-cast  */
+  --muted:     #41504A;          /* secondary text                        */
+  --line:      rgba(11,15,12,0.12); /* hairline borders / dividers         */
+
+  /* --- accent (the one brand colour) --- */
+  --accent:        #12E09B;      /* electric mint                          */
+  --accent-strong: #12E09B;      /* same hue, used for type/affordances    */
+  --accent-soft:   rgba(18,224,155,0.13); /* tints, wash backgrounds       */
+  --on-accent:     #062a1d;      /* text/icons on an accent fill           */
+
+  /* --- chapter colour fields (alternating white / faint mint) --- */
+  --why-bg:    #FFFFFF;  --why-ink:   #0B0F0C;  --why-muted: #41504A;
+  --how-bg:    #ECF6F0;  --how-ink:   #0B0F0C;  --how-muted: #41504A;
+  --what-bg:   #FFFFFF;  --what-ink:  #0B0F0C;  --what-muted:#41504A;
+  --eval-bg:   #ECF6F0;  --eval-ink:  #0B0F0C;  --eval-muted:#41504A;
+}

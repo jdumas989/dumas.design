@@ -1,0 +1,39 @@
+/* =========================================================================
+   modes.css — expressive directions set by [data-*] on :root
+   These are the "Tweaks" the portfolio exposes. Each is a data-attribute on
+   <html> that re-points tokens, so the whole page re-skins with no markup
+   changes. Three axes: feel (motion), typeface (type voice), mood (palette).
+   ========================================================================= */
+
+/* --- FEEL (motion energy) --- */
+:root[data-feel="calm"]     { --m: 0.4; }
+:root[data-feel="balanced"] { --m: 1; }
+:root[data-feel="bold"]     { --m: 1.85; }
+
+/* --- TYPEFACE (heading voice) --- */
+:root[data-typeface="editorial"] { --font-head: "adobe-garamond-pro", "EB Garamond", Garamond, serif; --head-italic: italic; --head-weight: 400; }
+:root[data-typeface="modern"]    { --font-head: "Space Grotesk", system-ui, sans-serif; --head-italic: normal; --head-weight: 600; }
+:root[data-typeface="bold-serif"]{ --font-head: "Fraunces", Georgia, serif; --head-italic: italic; --head-weight: 600; }
+:root[data-typeface="modern"] h1, :root[data-typeface="modern"] h2, :root[data-typeface="modern"] h3 { letter-spacing: -0.035em; line-height: 0.94; }
+
+/* --- MOOD (palette) : override every colour token so all sections recolour --- */
+:root[data-mood="sand"] {
+  --bg:#EFE9E0; --surface:#FBF8F2; --ink:#1E1A14; --muted:#6B6356; --line:rgba(30,26,20,0.13);
+  --accent: oklch(0.57 0.13 52); --accent-strong: oklch(0.57 0.13 52); --accent-soft: oklch(0.57 0.13 52 / 0.12); --on-accent:#FFFFFF;
+  --why-bg: oklch(0.24 0.03 48); --why-ink:#F3EEE5; --why-muted:#B2A795;
+  --how-bg:#FBF8F2; --how-ink:#1E1A14; --how-muted:#6B6356;
+  --what-bg: oklch(0.89 0.065 72); --what-ink:#241D12; --what-muted:#766A53;
+  --eval-bg: oklch(0.90 0.05 118); --eval-ink:#1D2115; --eval-muted:#666C52;
+}
+:root[data-mood="midnight"] {
+  --bg:#0B0D13; --surface:#13161F; --ink:#ECEEF4; --muted:#A7AFC1; --line:rgba(236,238,244,0.13);
+  --accent: oklch(0.66 0.20 264); --accent-strong: oklch(0.66 0.20 264); --accent-soft: oklch(0.66 0.20 264 / 0.16); --on-accent:#06080E;
+  --why-bg: oklch(0.27 0.06 264); --why-ink:#EAEEF8; --why-muted:#9AA3BA;
+  --how-bg:#13161F; --how-ink:#ECEEF4; --how-muted:#A7AFC1;
+  --what-bg: oklch(0.27 0.045 305); --what-ink:#F1ECF5; --what-muted:#A99FB3;
+  --eval-bg: oklch(0.27 0.05 182); --eval-ink:#E7F2EF; --eval-muted:#8FA9A2;
+}
+:root[data-mood="midnight"] .chapter--what image-slot { --is-bg: rgba(255,255,255,0.05); }
+:root[data-mood="midnight"] .chapter--eval image-slot  { --is-bg: rgba(255,255,255,0.05); }
+:root[data-mood="midnight"] .card:hover { box-shadow: 0 24px 54px -24px rgba(0,0,0,0.7); }
+:root[data-mood="midnight"] .kpi { box-shadow: none; }
