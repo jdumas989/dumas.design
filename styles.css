@@ -1,0 +1,12 @@
+/* =========================================================================
+   Dumas Design System — global entry point
+   Consumers link THIS file. It is an @import manifest only; real rules live
+   in tokens/*.css (foundations) and portfolio.css (the site's components &
+   layout). Keep this file import-only.
+   ========================================================================= */
+@import "tokens/fonts.css";
+@import "tokens/colors.css";
+@import "tokens/typography.css";
+@import "tokens/spacing.css";
+@import "tokens/modes.css";
+@import "portfolio.css";
