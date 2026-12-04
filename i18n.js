@@ -183,8 +183,8 @@
       "Il s'agissait d'une réponse à un besoin souvent exprimé lors de nos recherches utilisateurs : consulter l’actualité tout en faisant autre chose.",
     "We first built the design system in Figma, with a core file gathering the main components across all devices, then one file for app-specific components and another for the web.":
       "Nous avons d’abord construit le design system sur Figma, avec un fichier principal regroupant les composants communs à tous les supports, puis un fichier pour les composants spécifiques à l’application et un autre pour le web.",
-    "Later, we made a mirror version in Claude Design so our prototypes follow the same rules. Both versions are updated together whenever a change is made.":
-      "Nous en avons ensuite créé une version miroir dans Claude Design, pour que nos prototypes suivent les mêmes règles. Les deux versions sont mises à jour en même temps à chaque modification.",
+    "Later, we made a mirror version in Claude so our prototypes follow the same rules. Both versions are updated together whenever a change is made.":
+      "Nous en avons ensuite créé une version miroir dans Claude, pour que nos prototypes suivent les mêmes règles. Les deux versions sont mises à jour en même temps à chaque modification.",
     "The components from both design systems enable the design team to design faster and developers to implement with precision.":
       "Les composants de ces deux design systems permettent à l’équipe design de concevoir plus vite et aux développeurs d’intégrer avec précision.",
     "With the new audio player design, playing an article in audio became far more visible. Once Play is pressed, it's much easier to see the options, and you can now build playlists.":
